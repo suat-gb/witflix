@@ -6,7 +6,15 @@ body {
     margin: 0px;
     font-family: "Inter", sans-serif;
 }
-
+.text-gray {
+    color: #808080;
+}
+.text-red {
+    color: #FF0000;
+}
+.bold {
+    font-weight: 600;
+}
 /*header styles */
 header{
     display: flex;
@@ -34,4 +42,51 @@ nav ul li a {
 }
 nav ul li a:hover {
     color: #FF0000;
+}
+
+/* header right section styles */
+header .header-right-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* main section styles */
+.main-section {
+    padding: 20px;
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    
+}
+.main-section .rec-plus-sixteen {
+    border: 2px solid black;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+.main-section .star {
+    color: #FF0000;
+}
+.main-section .author-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.main-section .btn .btn-play {
+    display:inline-block;
+    text-decoration: none;
+    color:white;
+    border: 1px solid transparent;
+    background-color: #FF0000;
+    padding: 12px 25px 12px 5px;
+    border-radius: 10px;
+    text-align: left;
+    cursor: pointer;
+}
+.main-section .btn .btn-play:hover {
+    background-color: white;
+    color: #FF0000;
+    border: 1px solid #FF0000;
+
 }
