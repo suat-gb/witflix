@@ -58,9 +58,10 @@ header .header-right-content {
     flex-direction: column;
     gap: 20px;
     width: 50%;
+    min-width: 500px;
     
 }
-.main-section .rec-plus-sixteen {
+.rec-plus-sixteen {
     border: 2px solid black;
     padding: 2px 5px;
     border-radius: 5px;
@@ -68,12 +69,12 @@ header .header-right-content {
 .main-section .star {
     color: #FF0000;
 }
-.main-section .author-section {
+.author-section {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.main-section .btn .btn-play {
+.btn .btn-play {
     display:inline-block;
     text-decoration: none;
     color:white;
@@ -84,9 +85,38 @@ header .header-right-content {
     text-align: left;
     cursor: pointer;
 }
-.main-section .btn .btn-play:hover {
+.btn .btn-play:hover {
     background-color: white;
     color: #FF0000;
     border: 1px solid #FF0000;
 
+}
+
+/* movie list section styles */
+.movie-list .movie-list-heading{
+    padding:0px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.movie-list .movie-list-cards {
+    display: flex;
+    gap: 40px;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+    
+}
+.movie-list .movie-card {
+   padding:0px 20px;
+   border: 1px solid #808080;
+   display: flex;
+   flex-direction: column;
+   flex: 1;
+   gap: 20px;
+   max-width: 500px;
+   min-width: 300px;
+   padding:10px;
+}
+.movie-info {
+    display:flex;
+    align-items: center;
 }
