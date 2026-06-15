@@ -6,6 +6,9 @@ body {
     margin: 0px;
     font-family: "Inter", sans-serif;
 }
+.pointer {
+    cursor: pointer;
+}
 .text-gray {
     color: #808080;
 }
@@ -119,4 +122,41 @@ header .header-right-content {
 .movie-info {
     display:flex;
     align-items: center;
+    gap: 10px;
+}
+
+/* footer section styles */
+footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 20px;
+    flex: 1;
+    margin: 30px 0px;
+}
+footer .right-content {
+    display: flex;
+    flex-direction: column;
+}
+footer .right-content ul {
+    padding-left: 0px;
+}
+ footer .follow-us .follow-us-heading{
+    padding-left:0px;   
+ }
+ footer .follow-us .apps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ footer .follow-us img {
+    width: 75px;
+    height: auto;
+ }
+ footer .left-content img {
+    width: 200px;
+    height: auto;
+}
+footer .app-store {
+    display: flex;
+    justify-content: space-around;
 }
